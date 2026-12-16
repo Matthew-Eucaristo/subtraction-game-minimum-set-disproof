@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/subtraction-game-minimum-set-disproof). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Disproof of the Minimum Subtraction-Set Conjecture and Exact Characterization
 
 Complete disproof of **Conjecture 1 (`conj:necessary-of-minimum-element`)** — together with all three conditional results derived from it (Theorem `thm:no-reflexive-no-minimum`, Corollary `cor:which-is-minimum`, and Corollary `thm:criterion-existence-minimum`) — from Takuto Maki, *Extremal elements of the family of subtraction sets with common $\mathcal{P}$-positions in subtraction games* ([arXiv:2612.03786](https://arxiv.org/abs/2612.03786), December 2026), together with the exact necessary and sufficient characterization of when $\mathscr{S}(W)$ has a minimum element.
